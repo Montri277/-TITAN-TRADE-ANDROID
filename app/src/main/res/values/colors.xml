@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="titan_black">#0C121E</color>
+    <color name="titan_gold">#D4AF37</color>
+    <color name="titan_green">#00D084</color>
+    <color name="titan_red">#FF4D4D</color>
+    <color name="titan_white">#FFFFFF</color>
+</resources>
